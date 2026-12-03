@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "455327774638",
+    "firebase_url": "https://loader-xpress-default-rtdb.firebaseio.com",
+    "project_id": "loader-xpress",
+    "storage_bucket": "loader-xpress.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455327774638:android:a0b88b79b78c8f304c7a3f",
+        "android_client_info": {
+          "package_name": "com.loaderxpress.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFX2lSjB1g66i-ELaQD8CewxfmSD_J1q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455327774638:android:12663dd045a5cdda4c7a3f",
+        "android_client_info": {
+          "package_name": "com.loaderxpress.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFX2lSjB1g66i-ELaQD8CewxfmSD_J1q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

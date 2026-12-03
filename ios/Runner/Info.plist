@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- App Basics -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+
+	<key>CFBundleDisplayName</key>
+	<string>Appzeto</string>
+
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+
+	<key>CFBundleName</key>
+	<string>Appzeto</string>
+
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+
+	<!-- Firebase -->
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+
+	<key>UIDeviceFamily</key>
+    <array>
+        <integer>1</integer> <!-- iPhone only -->
+    </array>
+
+
+	<!-- facebook  meta Event -->
+
+	<key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>fbAPP-ID</string>
+      </array>
+      </dict>
+    </array>
+    <key>FacebookAppID</key>
+    <string>------------------</string>
+    <key>FacebookClientToken</key>
+    <string>------------------</string>
+    <key>FacebookDisplayName</key>
+    <string>Appzeto</string>
+
+    <key>FacebookAutoLogAppEventsEnabled</key>
+    <true/>
+
+    <key>FacebookAdvertiserIDCollectionEnabled</key>
+    <true/>
+
+
+	<!-- facebook  meta Event -->
+
+
+
+	<!-- Payment / URL Query Schemes -->
+	<key>LSApplicationQueriesSchemes</key>
+
+		<!-- facebook  meta Event -->
+	 <array>
+        <string>fbapi</string>
+        <string>fb-messenger-share-api</string>
+
+		<!-- facebook  meta Event -->
+
+
+		<string>http</string>
+		<string>https</string>
+		<string>phonepe</string>
+		<string>tez</string>
+		<string>paytm</string>
+	</array>
+
+	<!-- facebook  meta Event -->
+
+	<key>NSUserTrackingUsageDescription</key>
+    <string>This data is used to deliver personalized ads and measure advertising performance.</string>
+
+    <!-- facebook  meta Event -->
+
+	<!-- Permissions -->
+	<key>NSCameraUsageDescription</key>
+	<string>Allow access to camera to capture photos for updating profile picture</string>
+
+	<key>NSContactsUsageDescription</key>
+	<string>Allow contact access to select contacts for SOS</string>
+
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Location access is required to book rides and find nearby drivers</string>
+
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Location access is required to track rides and ensure safety</string>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Allow microphone access for voice communication during rides and voice search</string>
+
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Speech recognition is used to search destination and address by voice</string>
+
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Allow access to photo library to update profile picture</string>
+
+	<!-- UI -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+
+
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+
+	<!-- Localization -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>ar</string>
+	</array>
+
+	<!-- File Sharing -->
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+
+	<key>UIFileSharingEnabled</key>
+	<true/>
+
+</dict>
+</plist>
