@@ -44,46 +44,9 @@
     </array>
 
 
-	<!-- facebook  meta Event -->
-
-	<key>CFBundleURLTypes</key>
-    <array>
-      <dict>
-      <key>CFBundleURLSchemes</key>
-      <array>
-        <string>fbAPP-ID</string>
-      </array>
-      </dict>
-    </array>
-    <key>FacebookAppID</key>
-    <string>------------------</string>
-    <key>FacebookClientToken</key>
-    <string>------------------</string>
-    <key>FacebookDisplayName</key>
-    <string>Loader Xpress</string>
-
-    <key>FacebookAutoLogAppEventsEnabled</key>
-    <true/>
-
-    <key>FacebookAdvertiserIDCollectionEnabled</key>
-    <true/>
-
-
-	<!-- facebook  meta Event -->
-
-
-
 	<!-- Payment / URL Query Schemes -->
 	<key>LSApplicationQueriesSchemes</key>
-
-		<!-- facebook  meta Event -->
-	 <array>
-        <string>fbapi</string>
-        <string>fb-messenger-share-api</string>
-
-		<!-- facebook  meta Event -->
-
-
+	<array>
 		<string>http</string>
 		<string>https</string>
 		<string>phonepe</string>
@@ -91,11 +54,12 @@
 		<string>paytm</string>
 	</array>
 
-	<!-- facebook  meta Event -->
-
 	<!-- Permissions -->
 	<key>NSCameraUsageDescription</key>
 	<string>Allow access to camera to capture photos for updating profile picture</string>
+
+	<key>NSCameraUsageDescription</key>
+	<string>Allow camera access to capture profile and delivery photos</string>
 
 	<key>NSContactsUsageDescription</key>
 	<string>Allow contact access to select contacts for SOS</string>
