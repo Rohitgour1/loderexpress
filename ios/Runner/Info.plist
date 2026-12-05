@@ -8,7 +8,7 @@
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 
 	<key>CFBundleDisplayName</key>
-	<string>Appzeto</string>
+	<string>Loader Xpress</string>
 
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
@@ -20,7 +20,7 @@
 	<string>6.0</string>
 
 	<key>CFBundleName</key>
-	<string>Appzeto</string>
+	<string>Loader Xpress</string>
 
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
@@ -60,7 +60,7 @@
     <key>FacebookClientToken</key>
     <string>------------------</string>
     <key>FacebookDisplayName</key>
-    <string>Appzeto</string>
+    <string>Loader Xpress</string>
 
     <key>FacebookAutoLogAppEventsEnabled</key>
     <true/>
