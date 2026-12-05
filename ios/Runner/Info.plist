@@ -93,11 +93,6 @@
 
 	<!-- facebook  meta Event -->
 
-	<key>NSUserTrackingUsageDescription</key>
-    <string>This data is used to deliver personalized ads and measure advertising performance.</string>
-
-    <!-- facebook  meta Event -->
-
 	<!-- Permissions -->
 	<key>NSCameraUsageDescription</key>
 	<string>Allow access to camera to capture photos for updating profile picture</string>
