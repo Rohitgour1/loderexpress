@@ -32,29 +32,37 @@ Future<void> commonSetup() async {
   ));
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   ConnectivityService().initialize();
-  await Permission.notification.isDenied.then((value) {
-    if (value) {
-      Permission.notification.request();
+  try {
+    if (await Permission.notification.isDenied) {
+      await Permission.notification.request();
     }
-  });
-
-  if (AppConstants.packageName == '' || AppConstants.signKey == '') {
-    var val = await PackageInfo.fromPlatform();
-    AppConstants.packageName = val.packageName;
-    AppConstants.signKey = val.buildSignature;
+  } catch (e) {
+    debugPrint('Notification permission error: $e');
   }
 
-  await Firebase.initializeApp(
-      // options: FirebaseOptions(
-      //     apiKey: AppConstants.firbaseApiKey,
-      //     appId: AppConstants.firebaseAppId,
-      //     messagingSenderId: AppConstants.firebasemessagingSenderId,
-      //     projectId: AppConstants.firebaseProjectId)
-      );
+  try {
+    if (AppConstants.packageName == '' || AppConstants.signKey == '') {
+      var val = await PackageInfo.fromPlatform();
+      AppConstants.packageName = val.packageName;
+      AppConstants.signKey = val.buildSignature;
+    }
+  } catch (e) {
+    debugPrint('PackageInfo error: $e');
+  }
+
+  try {
+    await Firebase.initializeApp();
+  } catch (e) {
+    debugPrint('Firebase init error: $e');
+  }
   await locator.init();
 
-  PushNotification().initMessaging();
-  FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
+  try {
+    await PushNotification().initMessaging();
+    FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
+  } catch (e) {
+    debugPrint('PushNotification init error: $e');
+  }
 
   // Bloc.observer = const SimpleBlocObserver();
 }
